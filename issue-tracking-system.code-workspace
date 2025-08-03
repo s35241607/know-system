@@ -1,0 +1,39 @@
+{
+    "folders": [
+        {
+            "name": "🏠 Root",
+            "path": "."
+        },
+        {
+            "name": "🐍 Backend",
+            "path": "./backend"
+        },
+        {
+            "name": "🌐 Frontend", 
+            "path": "./frontend"
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "./backend/venv/bin/python",
+        "python.terminal.activateEnvironment": true,
+        "python.analysis.extraPaths": ["./backend"],
+        "python.envFile": "${workspaceFolder}/backend/.env",
+        "typescript.preferences.importModuleSpecifier": "relative",
+        "vue.server.hybridMode": true,
+        "files.associations": {
+            "*.vue": "vue"
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-python.python",
+            "ms-python.pylance",
+            "Vue.volar",
+            "Vue.vscode-typescript-vue-plugin",
+            "ms-vscode.vscode-typescript-next",
+            "rangav.vscode-thunder-client",
+            "ms-vscode-remote.remote-containers",
+            "ms-azuretools.vscode-docker"
+        ]
+    }
+}

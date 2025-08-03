@@ -1,0 +1,31 @@
+{
+  "name": "議題追蹤系統偵錯配置",
+  "version": "1.0.0",
+  "configurations": [
+    {
+      "name": "FastAPI Debug",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/debug_start.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/backend"
+      },
+      "args": [],
+      "justMyCode": false,
+      "stopOnEntry": false
+    },
+    {
+      "name": "Simple Test",
+      "type": "python", 
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/simple_debug_test.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/backend"
+      }
+    }
+  ]
+}
